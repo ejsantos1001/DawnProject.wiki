@@ -1,6 +1,6 @@
 Welcome to the DawnProject wiki!
 
-This project is a test automation Rig Using TestNG, Selenium Webdriver and java
+This project is a test automation Rig Using TestNG, Selenium Webdriver and Java
 
 Requirements
 
