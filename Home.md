@@ -12,8 +12,8 @@ http://testng.org/doc/download.html
 
 Java SDK
 
-Reference:
-http://www.codeproject.com/Articles/1006514/Page-Factory-Based-Selenium-Automation-Framework
+References:
+http://www.codeproject.com/Articles/1006514/Page-Factory-Based-Selenium-Automation-Framework  
 http://www.seleniumeasy.com/selenium-tutorials/simple-page-object-model-framework-example
 
 
